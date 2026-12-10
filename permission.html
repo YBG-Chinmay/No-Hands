@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>No-Hands: camera access</title>
+    <style>
+      body { font: 15px -apple-system, BlinkMacSystemFont, sans-serif; color: #1f2328; max-width: 520px; margin: 80px auto; padding: 0 20px; }
+      button { font: inherit; font-weight: 600; padding: 10px 18px; border: 0; border-radius: 6px; background: #1f883d; color: #fff; cursor: pointer; }
+      .note { color: #57606a; font-size: 13px; }
+      #status { margin-top: 16px; }
+    </style>
+  </head>
+  <body>
+    <h1>Allow camera access</h1>
+    <p>No-Hands watches your head tilt through the webcam to scroll Instagram Reels. Video never leaves your computer: the face tracking runs inside the extension.</p>
+    <button id="allow">Allow camera</button>
+    <p id="status"></p>
+    <p class="note">If Chrome doesn't ask, also check System Settings → Privacy &amp; Security → Camera and make sure Google Chrome is turned on.</p>
+    <script src="permission.js"></script>
+  </body>
+</html>
