@@ -1,0 +1,12 @@
+{
+  "name": "no-hands",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension that scrolls Instagram Reels with head-flick gestures.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "vendor": "sh scripts/vendor.sh"
+  },
+  "license": "MIT"
+}

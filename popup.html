@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>No-Hands Reels</h1>
+      <span id="state" class="state">Off</span>
+    </header>
+
+    <div class="buttons">
+      <button id="toggle" class="primary">Start</button>
+      <button id="calibrate" disabled title="Look at the screen normally, then click">Set neutral</button>
+    </div>
+
+    <p id="message" class="message" hidden></p>
+
+    <section class="meter" aria-label="Live head tilt">
+      <div class="meter-head">
+        <span id="face">No camera</span>
+        <span id="fps"></span>
+      </div>
+      <div class="bar">
+        <div class="zone up" id="zoneUp"></div>
+        <div class="zone down" id="zoneDown"></div>
+        <div class="center"></div>
+        <div class="needle" id="needle"></div>
+      </div>
+      <div class="meter-labels"><span>Head down</span><span>Head up</span></div>
+      <div class="meter-head">
+        <span>Tilt <b id="delta">0°</b></span>
+        <span>Speed <b id="speed">0°/s</b></span>
+      </div>
+    </section>
+
+    <section class="settings">
+      <label>
+        <span>Tilt needed <b id="angleThresholdValue"></b></span>
+        <input type="range" id="angleThreshold" min="4" max="25" step="1" />
+      </label>
+      <label>
+        <span>Flick speed needed <b id="minSpeedValue"></b></span>
+        <input type="range" id="minSpeed" min="20" max="200" step="5" />
+      </label>
+      <label>
+        <span>Cooldown <b id="cooldownMsValue"></b></span>
+        <input type="range" id="cooldownMs" min="100" max="1000" step="50" />
+      </label>
+      <label class="check">
+        <input type="checkbox" id="swapDirections" />
+        <span>Swap directions (head down = next reel)</span>
+      </label>
+    </section>
+
+    <footer>Shortcut: <kbd>⌥</kbd><kbd>⇧</kbd><kbd>H</kbd> turns tracking on or off</footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
